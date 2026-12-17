@@ -7,8 +7,9 @@ cron job ran every minute instead of every month.
 import os
 import sys
 
+SCHEDULE = "* * * * *"
 LINE = (
-    "In my defense, * * * * * looked like five little stars, and I "
+    f"In my defense, {SCHEDULE} looked like five little stars, and I "
     "thought the job deserved a constellation, not a calendar."
 )
 
